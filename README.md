@@ -1,6 +1,6 @@
 # Moondream
 
-Lightweight model which has a semantic understanding of images. Website [here](https://moondream.ai).
+Lightweight model which has a semantic understanding of images. Website [here](https://moondream.ai). This implementation is for 'Apple Silicon' (M-series) macs.
 
 ## Installation
 
@@ -14,7 +14,14 @@ Use pip to install packages (as per https://developer.apple.com/metal/pytorch/)
 
 ```bash
 pip install --pre torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/nightly/cpu
-pip install transformers pillow einops pyvips-binary pyvips accelerate matplotlib
+pip install transformers pillow einops pyvips-binary pyvips accelerate matplotlib jupyter
+```
+
+Notebook use
+
+```bash
+python -m ipykernel install --user --name moondream
+jupyter lab
 ```
 
 ## Usage
